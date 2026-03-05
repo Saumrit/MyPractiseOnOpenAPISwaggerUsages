@@ -1,13 +1,13 @@
-package com.saumrit.MySpringBootPractiseWithMongoDB;
+package com.saumrit.OpenAPISwaggerDemo;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MySpringBootPractiseWithMongoDbApplication {
+public class OpenAPISwaggerDemo {
 
 	public static void main(String[] args) {
-		SpringApplication.run(MySpringBootPractiseWithMongoDbApplication.class, args);
+		SpringApplication.run(OpenAPISwaggerDemo.class, args);
 	}
 
 }

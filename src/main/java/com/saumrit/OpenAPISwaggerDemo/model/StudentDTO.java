@@ -1,4 +1,4 @@
-package com.saumrit.MySpringBootPractiseWithMongoDB.model;
+package com.saumrit.OpenAPISwaggerDemo.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

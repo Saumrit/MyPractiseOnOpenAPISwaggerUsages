@@ -1,6 +1,6 @@
-package com.saumrit.MySpringBootPractiseWithMongoDB.repository;
+package com.saumrit.OpenAPISwaggerDemo.repository;
 
-import com.saumrit.MySpringBootPractiseWithMongoDB.model.StudentDTO;
+import com.saumrit.OpenAPISwaggerDemo.model.StudentDTO;
 import org.springframework.data.mongodb.repository.MongoRepository;
 import org.springframework.stereotype.Repository;
 

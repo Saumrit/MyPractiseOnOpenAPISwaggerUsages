@@ -6,7 +6,7 @@ plugins {
 
 group = 'com.saumrit'
 version = '0.0.1-SNAPSHOT'
-description = 'Demo project for Spring Boot with MongoDB'
+description = 'Demo project for Spring Boot with Swagger UI'
 
 java {
 	toolchain {
@@ -28,6 +28,7 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-web'
 	implementation 'org.springframework.boot:spring-boot-starter-actuator'
 	implementation 'org.springframework.boot:spring-boot-starter-data-mongodb'
+	implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.1.0'
 	compileOnly 'org.projectlombok:lombok'
 	annotationProcessor 'org.projectlombok:lombok'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
@@ -37,3 +38,4 @@ dependencies {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+

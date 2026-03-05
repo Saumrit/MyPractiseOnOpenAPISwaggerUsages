@@ -1,7 +1,7 @@
-package com.saumrit.MySpringBootPractiseWithMongoDB.service;
+package com.saumrit.OpenAPISwaggerDemo.service;
 
-import com.saumrit.MySpringBootPractiseWithMongoDB.model.StudentDTO;
-import com.saumrit.MySpringBootPractiseWithMongoDB.repository.MyStudentRepository;
+import com.saumrit.OpenAPISwaggerDemo.model.StudentDTO;
+import com.saumrit.OpenAPISwaggerDemo.repository.MyStudentRepository;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
